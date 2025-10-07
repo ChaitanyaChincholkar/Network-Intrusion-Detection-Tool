@@ -301,8 +301,11 @@ async def get_network_stats(request: Request):
 # ============= WebSocket Route =============
 @app.websocket("/ws")
 async def websocket_endpoint(websocket: WebSocket, token: Optional[str] = None):
+    logger.info(f"WebSocket connection attempt with token: {token[:10] if token else 'None'}...")
+    
     # Authenticate via query parameter
     if not token:
+        logger.warning("WebSocket connection rejected: no token provided")
         await websocket.close(code=1008)
         return
     
