@@ -107,7 +107,7 @@ function App() {
     if (!sessionToken) return;
 
     const wsUrl = BACKEND_URL.replace('https://', 'wss://').replace('http://', 'ws://');
-    const websocket = new WebSocket(`${wsUrl}/ws?token=${sessionToken}`);
+    const websocket = new WebSocket(`${wsUrl}/api/ws?token=${sessionToken}`);
 
     websocket.onopen = () => {
       console.log('WebSocket connected');
