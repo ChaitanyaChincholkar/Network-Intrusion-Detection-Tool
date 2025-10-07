@@ -19,7 +19,7 @@ from pymongo import MongoClient
 class NetworkIDSBackendTester:
     def __init__(self):
         self.base_url = "https://packet-watch.preview.emergentagent.com/api"
-        self.ws_url = "wss://packet-watch.preview.emergentagent.com/ws"
+        self.ws_url = "wss://packet-watch.preview.emergentagent.com/api/ws"
         self.mongo_url = "mongodb://localhost:27017"
         self.db_name = "test_database"
         
