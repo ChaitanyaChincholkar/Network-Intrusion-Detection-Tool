@@ -258,12 +258,15 @@ class NetworkIDSBackendTester:
                         packet_data = json.loads(message)
                         packets_received += 1
                         
+                        self.log(f"Received packet data: {packet_data}", test_name)
+                        
                         # Verify packet structure
                         required_fields = ["id", "source_ip", "dest_ip", "threat_level", "threat_type", "user_id"]
                         missing_fields = [field for field in required_fields if field not in packet_data]
                         
                         if missing_fields:
                             self.log(f"❌ Packet missing fields: {missing_fields}", test_name)
+                            self.log(f"Available fields: {list(packet_data.keys())}", test_name)
                             return False
                         
                         if packet_data.get("user_id") != self.test_user_id:
