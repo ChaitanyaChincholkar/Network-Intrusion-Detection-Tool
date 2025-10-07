@@ -270,3 +270,5 @@ agent_communication:
       message: "Initial implementation complete. Built full-stack Network IDS with Emergent Auth, WebSocket streaming, mock packet generator, threat visualization, and analytics dashboard. All core features implemented. Backend ready for testing."
     - agent: "testing"
       message: "✅ BACKEND TESTING COMPLETE - All 5 high-priority backend tasks are working correctly. Fixed datetime timezone issue and WebSocket routing. All APIs tested: auth endpoints, threat storage/retrieval, stats API, and real-time WebSocket streaming. Mock packet generator creates realistic data. Ready for frontend testing or deployment."
+    - agent: "main"
+      message: "User reported dashboard not working after authentication. Fixed WebSocket connection issue - added missing /api prefix to WebSocket URL. Changed from /ws to /api/ws to match backend routing."
