@@ -197,13 +197,16 @@ frontend:
     implemented: true
     working: "NA"
     file: "/app/frontend/src/App.js"
-    stuck_count: 0
+    stuck_count: 1
     priority: "high"
     needs_retesting: true
     status_history:
         - working: "NA"
           agent: "main"
           comment: "Implemented WebSocket client with authentication token, connection status indicator, and message handling"
+        - working: "NA"
+          agent: "main"
+          comment: "Fixed WebSocket URL - added /api prefix to match backend routing (/api/ws instead of /ws)"
   
   - task: "Live Threat Map Visualization"
     implemented: true
