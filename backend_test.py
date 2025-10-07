@@ -299,7 +299,7 @@ class NetworkIDSBackendTester:
         
         try:
             # Test WebSocket without token (should fail)
-            async with websockets.connect(self.ws_url, timeout=5) as websocket:
+            async with websockets.connect(self.ws_url) as websocket:
                 self.log("❌ WebSocket should not connect without token", test_name)
                 return False
                 
