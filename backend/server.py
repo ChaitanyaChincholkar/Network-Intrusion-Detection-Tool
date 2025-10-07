@@ -299,7 +299,7 @@ async def get_network_stats(request: Request):
     )
 
 # ============= WebSocket Route =============
-@app.websocket("/ws")
+@api_router.websocket("/ws")
 async def websocket_endpoint(websocket: WebSocket, token: Optional[str] = None):
     logger.info(f"WebSocket connection attempt with token: {token[:10] if token else 'None'}...")
     
