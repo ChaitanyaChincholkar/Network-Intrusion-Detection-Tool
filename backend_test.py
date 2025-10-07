@@ -244,7 +244,7 @@ class NetworkIDSBackendTester:
             # Test WebSocket connection with authentication
             ws_url_with_token = f"{self.ws_url}?token={self.test_session_token}"
             
-            async with websockets.connect(ws_url_with_token, timeout=10) as websocket:
+            async with websockets.connect(ws_url_with_token) as websocket:
                 self.log("✅ WebSocket connection established", test_name)
                 
                 # Wait for some packets
