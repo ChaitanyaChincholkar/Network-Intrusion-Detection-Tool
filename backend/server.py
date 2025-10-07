@@ -325,6 +325,7 @@ async def websocket_endpoint(websocket: WebSocket, token: Optional[str] = None):
         return
     
     user_id = session["user_id"]
+    logger.info(f"WebSocket authenticated for user: {user_id}")
     await manager.connect(websocket, user_id)
     
     try:
